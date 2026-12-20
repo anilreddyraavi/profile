@@ -282,6 +282,7 @@
                 <th class="py-4 px-5">SDLC Phase</th>
                 <th class="py-4 px-5">Tech Stack</th>
                 <th class="py-4 px-5">Core AI Capabilities</th>
+                <th class="py-4 px-5">Human Control </th>
                 <th class="py-4 px-5">Value </th>
               </tr>
             </thead>
@@ -488,6 +489,7 @@
         badge: 'Spec-First',
         coreAI: 'Structured spec generation, requirement refinement, user story decomposition, ambiguity detection',
         value: 'Shifts quality left; creates machine-readable specs that ground downstream AI coding agents and reduce rework.',
+        humanControl: 'Product owner and architect approve the spec.',
         icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>'
       },
       {
@@ -498,6 +500,7 @@
         badge: 'Design',
         coreAI: 'AI-assisted wireframing, design-to-code handoff, component consistency checks',
         value: 'Accelerates prototyping and gives coding agents structured UI context.',
+        humanControl: 'Designer and business sign-off.',
         icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/>'
       },
       {
@@ -508,6 +511,7 @@
         badge: 'Architecture',
         coreAI: 'Prompt-to-architecture diagramming, sequence diagrams, technical RFC drafting',
         value: 'Keeps architecture diagrams versioned alongside code and speeds up design reviews.',
+        humanControl: 'Architecture review board.',
         icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>'
       },
       {
@@ -518,6 +522,7 @@
         badge: 'Agentic IDE',
         coreAI: 'IDE autocomplete, agentic multi-file edits, refactoring, boilerplate & doc generation',
         value: 'High developer velocity, shifting the bottleneck from writing code to reviewing it.',
+        humanControl: 'Mandatory peer review on every PR.',
         icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>'
       },
       {
@@ -528,6 +533,7 @@
         badge: 'Quality',
         coreAI: 'Unit/integration test generation, synthetic test data creation, flake analysis & test repair',
         value: 'Closes coverage gaps faster so QA focuses on exploratory and system-level validation.',
+        humanControl: 'Coverage and quality gates in the pipeline.',
         icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>'
       },
       {
@@ -538,6 +544,7 @@
         badge: 'GitOps',
         coreAI: 'GitOps progressive delivery, release automation, policy-gated syncs, auto-rollbacks',
         value: 'Fewer, safer deployments to OpenShift Kubernetes clusters with automated recovery.',
+        humanControl: 'Environment approvals; policy as code.',
         icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/>'
       },
       {
@@ -548,6 +555,7 @@
         badge: 'AIOps',
         coreAI: 'Causal AIOps root-cause analysis, anomaly detection on OCP pods/services, automated SLO gating',
         value: 'Filters alert noise and cuts MTTR by pinpointing exact failing deployments.',
+        humanControl: 'On-call engineers; incident process unchanged.',
         icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>'
       }
     ];
@@ -670,7 +678,11 @@
             <p class="text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed">${p.coreAI}</p>
           </div>
           <div class="rounded-xl bg-tealDev-600/5 dark:bg-tealDev-500/10 border border-tealDev-600/15 dark:border-tealDev-500/25 p-4">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-tealDev-700 dark:text-tealDev-400 mb-1.5">Discussion Talking Point / Value</h4>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-tealDev-700 dark:text-tealDev-400 mb-1.5">Human Control</h4>
+            <p class="text-sm sm:text-base text-slate-800 dark:text-slate-100 leading-relaxed">${p.humanControl}</p>
+          </div>
+          <div class="rounded-xl bg-tealDev-600/5 dark:bg-tealDev-500/10 border border-tealDev-600/15 dark:border-tealDev-500/25 p-4">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-tealDev-700 dark:text-tealDev-400 mb-1.5">Value</h4>
             <p class="text-sm sm:text-base text-slate-800 dark:text-slate-100 leading-relaxed">${p.value}</p>
           </div>
         </div>
@@ -690,6 +702,7 @@
             </span>
           </td>
           <td class="py-4 px-5 text-slate-600 dark:text-slate-300 min-w-[220px]">${p.coreAI}</td>
+          <td class="py-4 px-5 text-slate-600 dark:text-slate-300 min-w-[220px]">${p.humanControl}</td>
           <td class="py-4 px-5 text-slate-600 dark:text-slate-300 min-w-[220px]">${p.value}</td>
         </tr>
       `).join('');
