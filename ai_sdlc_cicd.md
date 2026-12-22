@@ -1,6 +1,6 @@
 # AI Across the SDLC & CI/CD Pipeline: GitHub, ArgoCD & OpenShift
 
-> **Interactive version:** Explore the live architecture explorer, phase toggles, and governance cards on GitHub Pages: `https://anilreddyraavi.github.io/profile/ai_sdlc_cicd.html`
+> **Interactive version:** Explore the live architecture explorer, phase toggles, and governance cards on GitHub Pages: https://anilreddyraavi.github.io/profile/ai_sdlc_cicd.html
 
 Most teams still treat AI in software delivery as an IDE autocomplete shortcut. The bigger leverage comes from treating AI as a **lifecycle multiplier**—grounding specs upstream, keeping deterministic gates intact in CI/CD, and pairing GitOps on OpenShift (OCP) with AIOps feedback loops.
 
