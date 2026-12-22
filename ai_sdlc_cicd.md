@@ -16,7 +16,7 @@ Most teams still treat AI in software delivery as an IDE autocomplete shortcut. 
 | Deploy | GitHub Actions + ArgoCD (OCP) | Progressive delivery, policy-gated syncs, auto-rollbacks | Environment approvals & policy-as-code | Fewer, safer OCP releases with fast recovery |
 | Monitor | Dynatrace Davis AI *(suggested)* | Causal AIOps root-cause analysis, anomaly detection, SLO gating | On-call engineers & incident process | Cuts alert noise and MTTR |
 
-![AI Across the SDLC: Tech Stack Integration](<AI SDLC_Myproposal.jpeg>)
+![AI Across the SDLC: Tech Stack Integration](<AI SDLC_MyProposal.jpeg>)
 
 ## Injecting AI into the CI/CD Pipeline
 
